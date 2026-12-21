@@ -22,3 +22,6 @@ dist
 
 # local configß
 *.local
+.open-next
+.wrangler
+.dev.vars*
